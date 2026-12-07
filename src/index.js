@@ -19,6 +19,7 @@ import Apperror from './modules/sharecomponents/Apperror';
 import Headoffice from './modules/users/mainbranch/Headoffice';
 import Graph from './modules/users/userdashboard/Graph';
 import MainDashboard from './modules/users/userdashboard/MainDashboard';
+import Map from './modules/users/userdashboard/Map';
 
 
 
@@ -36,6 +37,7 @@ root.render(
               <Route path='productlist/details/:id' element={<Productdetails/>}/>
               <Route path='propspage' element={<Headoffice/>}></Route>
               <Route path='graphpage' element={<Graph/>}/>
+              <Route path='map' element={<Map />}/>
               <Route path='*' element={<Apperror/>}/>
         </Route>
         <Route path='admins' element={<AdminLogin/>}/>

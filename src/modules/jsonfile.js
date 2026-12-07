@@ -25,8 +25,8 @@ export const appsidebar = [
         "usericon":"",
     },
     {
-        "usermenu":"Others",
-        "userroute":"others",
+        "usermenu":"Map",
+        "userroute":"map",
         "usericon":"",
     }
 ];
